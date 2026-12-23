@@ -1,0 +1,43 @@
+{
+  "input": "postos.csv",
+  "output": "../imagens/mapa_postos_skill.png",
+  "title": "A rede diplomática e consular do Brasil no mundo",
+  "subtitle": "225 postos em 195 cidades. Os países em azul têm embaixada brasileira instalada (134 no total).",
+  "source": "Fonte: Ministério das Relações Exteriores (Itamaraty), dados de 22/12/2026. Mapa: Natural Earth, projeção Equal Earth.",
+  "categories": [
+    {
+      "label": "Embaixada",
+      "short": "Emb.",
+      "values": [
+        "E"
+      ]
+    },
+    {
+      "label": "Consulado",
+      "short": "Cons.",
+      "values": [
+        "CG",
+        "C",
+        "VC"
+      ]
+    },
+    {
+      "label": "Missão, delegação ou escritório",
+      "short": "Outros",
+      "values": [
+        "M",
+        "ESC"
+      ]
+    }
+  ],
+  "paint_category": "Embaixada",
+  "painted_label": "País com embaixada",
+  "highlight_country": "Brasil",
+  "ring_note": "Anel laranja: embaixada e consulado",
+  "region_title": "Postos por região",
+  "ranking_title": "Países com mais postos",
+  "lon_range": [
+    -134,
+    180
+  ]
+}

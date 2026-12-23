@@ -1,0 +1,226 @@
+nome,categoria,cidade,pais,regiao,lat,lon
+Embaixada em Pretória,E,Pretória,África do Sul,África,-25.753,28.198
+Consulado-Geral na Cidade do Cabo,CG,Cidade do Cabo,África do Sul,África,-33.924,18.427
+Embaixada em Tirana,E,Tirana,Albânia,Europa,41.333,19.829
+Embaixada em Berlim,E,Berlim,Alemanha,Europa,52.526,13.407
+Consulado-Geral em Frankfurt,CG,Frankfurt,Alemanha,Europa,50.116,8.685
+Consulado-Geral em Munique,CG,Munique,Alemanha,Europa,48.145,11.588
+Embaixada em Luanda,E,Luanda,Angola,África,-8.841,13.237
+Consulado-Geral em Luanda,CG,Luanda,Angola,,-8.841,13.237
+Embaixada em Riade,E,Riade,Arábia Saudita,Oriente Médio,24.691,46.728
+Embaixada em Argel,E,Argel,Argélia,África,36.754,3.066
+Embaixada em Buenos Aires,E,Buenos Aires,Argentina,Américas,-34.607,-58.385
+Consulado-Geral em Buenos Aires,CG,Buenos Aires,Argentina,Américas,-34.607,-58.385
+Consulado-Geral em Córdoba,CG,Córdoba,Argentina,Américas,-31.424,-64.184
+Consulado-Geral em Mendoza,CG,Mendoza,Argentina,,-32.895,-68.845
+Consulado em Paso de los Libres,C,Paso de los Libres,Argentina,Américas,-29.714,-57.092
+Consulado em Puerto Iguazu,C,Puerto Iguazú,Argentina,Américas,-25.604,-54.573
+Embaixada em Ierevan,E,Ierevan,Armênia,Ásia e Oceania,40.185,44.522
+Embaixada em Camberra,E,Camberra,Austrália,Ásia e Oceania,-35.284,149.154
+Consulado-Geral em Sydney,CG,Sydney,Austrália,Ásia e Oceania,-33.874,151.236
+Embaixada em Viena,E,Viena,Áustria,Europa,48.214,16.377
+Missão junto à AIEA,M,Viena,Áustria,Europa,48.214,16.377
+Embaixada em Baku,E,Baku,Azerbaijão,Ásia e Oceania,40.413,49.88
+Embaixada em Nassau,E,Nassau,Bahamas,Américas,25.061,-77.355
+Embaixada em Manama,E,Manama,Bahrein,Oriente Médio,26.233,50.59
+Embaixada em Daca,E,Daca,Bangladesh,Ásia e Oceania,23.813,90.426
+Embaixada em Bridgetown,E,Bridgetown,Barbados,Américas,13.101,-59.622
+Embaixada em Minsk,E,Minsk,Belarus,Europa,53.907,27.572
+Embaixada em Bruxelas,E,Bruxelas,Bélgica,Europa,50.857,4.357
+Consulado-Geral em Bruxelas,CG,Bruxelas,Bélgica,Europa,50.857,4.357
+Embaixada em Belmopan,E,Belmopan,Belize,Américas,17.25,-88.765
+Embaixada em Cotonou,E,Cotonou,Benin,África,6.37,2.435
+Embaixada em La Paz,E,La Paz,Bolívia,Américas,-16.502,-68.132
+Consulado-Geral em Cochabamba,CG,Cochabamba,Bolívia,Américas,-17.393,-66.164
+Consulado-Geral em Santa Cruz de la Sierra,CG,Santa Cruz de la Sierra,Bolívia,Américas,-17.783,-63.184
+Consulado em Puerto Quijarro,C,Puerto Quijarro,Bolívia,Américas,-19.004,-57.721
+Consulado em Cobija,C,Cobija,Bolívia,Américas,-11.032,-68.773
+Consulado em Guayaramerín,C,Guayaramerín,Bolívia,Américas,-10.831,-65.363
+Embaixada em Sarajevo,E,Sarajevo,Bósnia e Herzegovina,Europa,43.863,18.416
+Embaixada em Gaborone,E,Gaborone,Botsuana,África,-24.653,25.916
+Embaixada em Sófia,E,Sófia,Bulgária,Europa,42.704,23.328
+Embaixada em Uagadugu,E,Uagadugu,Burkina Faso,África,12.37,-1.517
+Embaixada em Praia,E,Praia,Cabo Verde,África,14.931,-23.509
+Embaixada em Iaundê,E,Iaundê,Camarões,África,3.85,11.507
+Embaixada em Phnom Penh,E,Phnom Penh,Camboja,Ásia e Oceania,11.562,104.936
+Embaixada em Ottawa,E,Ottawa,Canadá,Américas,45.424,-75.707
+Consulado-Geral em Montreal,CG,Montreal,Canadá,Américas,45.504,-73.575
+Consulado-Geral em Toronto,CG,Toronto,Canadá,Américas,43.653,-79.383
+Consulado-Geral em Vancouver,CG,Vancouver,Canadá,Américas,49.284,-123.133
+Delegação junto à OACI,M,Montreal,Canadá,Américas,45.504,-73.575
+Embaixada em Doha,E,Doha,Catar,Oriente Médio,25.291,51.54
+Embaixada em Astana,E,Astana,Cazaquistão,Ásia e Oceania,51.137,71.448
+Embaixada em Santiago,E,Santiago,Chile,Américas,-33.455,-70.676
+Consulado-Geral em Santiago,CG,Santiago,Chile,Américas,-33.455,-70.676
+Embaixada em Pequim,E,Pequim,China,Ásia e Oceania,39.903,116.42
+Consulado-Geral em Cantão,CG,Cantão,China,Ásia e Oceania,23.132,113.278
+Consulado-Geral em Hong Kong,CG,Hong Kong,China,Ásia e Oceania,22.322,114.188
+Consulado-Geral em Xangai,CG,Xangai,China,Ásia e Oceania,31.232,121.489
+Escritório de Representação em Taipé,ESC,Taipé,Taiwan,Ásia e Oceania,25.031,121.579
+Consulado-Geral em Chengdu,CG,Chengdu,China,Ásia e Oceania,30.572,104.086
+Embaixada em Nicósia,E,Nicósia,Chipre,Europa,35.172,33.39
+Embaixada em Bogotá,E,Bogotá,Colômbia,Américas,4.709,-74.074
+Vice-Consulado em Letícia,VC,Letícia,Colômbia,Américas,-4.21,-69.944
+Embaixada em Kinshasa,E,Kinshasa,RD Congo,África,-4.331,15.317
+Embaixada em Brazzaville,E,Brazzaville,República do Congo,África,-4.271,15.277
+Embaixada em Pyongyang,E,Pyongyang,Coreia do Norte,Ásia e Oceania,39.024,125.77
+Embaixada em Seul,E,Seul,Coreia do Sul,Ásia e Oceania,37.573,127.001
+Embaixada em São José,E,São José,Costa Rica,Américas,9.931,-84.095
+Embaixada em Abidjã,E,Abidjã,Costa do Marfim,África,5.36,-4.027
+Embaixada em Zagreb,E,Zagreb,Croácia,Europa,45.814,15.988
+Embaixada em Havana,E,Havana,Cuba,Américas,23.113,-82.374
+Embaixada em Copenhague,E,Copenhague,Dinamarca,Europa,55.686,12.58
+Embaixada no Cairo,E,Cairo,Egito,África,30.041,31.249
+Embaixada em São Salvador,E,São Salvador,El Salvador,Américas,13.692,-89.227
+Embaixada em Abu Dhabi,E,Abu Dhabi,Emirados Árabes Unidos,Oriente Médio,24.451,54.38
+Embaixada em Quito,E,Quito,Equador,Américas,-0.181,-78.473
+Embaixada em Bratislava,E,Bratislava,Eslováquia,Europa,48.155,17.117
+Embaixada em Liubliana,E,Liubliana,Eslovênia,Europa,46.065,14.518
+Embaixada em Madri,E,Madri,Espanha,Europa,40.422,-3.695
+Consulado-Geral em Madri,CG,Madri,Espanha,Europa,40.422,-3.695
+Consulado-Geral em Barcelona,CG,Barcelona,Espanha,Europa,41.394,2.176
+Embaixada em Washington,E,Washington,Estados Unidos,Américas,38.904,-77.045
+Consulado-Geral em Atlanta,CG,Atlanta,Estados Unidos,Américas,33.752,-84.395
+Consulado-Geral em Boston,CG,Boston,Estados Unidos,Américas,42.363,-71.065
+Consulado-Geral em Chicago,CG,Chicago,Estados Unidos,Américas,41.884,-87.637
+Consulado-Geral em Hartford,CG,Hartford,Estados Unidos,Américas,41.763,-72.686
+Consulado-Geral em Houston,CG,Houston,Estados Unidos,Américas,29.761,-95.377
+Consulado-Geral em Los Angeles,CG,Los Angeles,Estados Unidos,Américas,34.054,-118.25
+Consulado-Geral em Miami,CG,Miami,Estados Unidos,Américas,25.761,-80.196
+Consulado-Geral em Nova York,CG,Nova York,Estados Unidos,Américas,40.755,-73.974
+Consulado-Geral em São Francisco,CG,São Francisco,Estados Unidos,Américas,37.772,-122.429
+Consulado-Geral em Washington,CG,Washington,Estados Unidos,Américas,38.904,-77.045
+Missão junto à OEA,M,Washington,Estados Unidos,Américas,38.904,-77.045
+Missão junto à ONU,M,Nova York,Estados Unidos,Américas,40.755,-73.974
+Consulado-Geral em Orlando,CG,Orlando,Estados Unidos,Américas,28.543,-81.386
+Embaixada em Talin,E,Talin,Estônia,Europa,59.447,24.762
+Embaixada em Adis Abeba,E,Adis Abeba,Etiópia,África,9.01,38.76
+Embaixada em Manila,E,Manila,Filipinas,Ásia e Oceania,14.6,120.999
+Embaixada em Helsinque,E,Helsinque,Finlândia,Europa,60.179,24.952
+Embaixada em Paris,E,Paris,França,Europa,48.865,2.356
+Consulado-Geral em Marselha,CG,Marselha,França,,43.305,5.377
+Consulado-Geral em Paris,CG,Paris,França,Europa,48.865,2.356
+"Consulado-Geral em Caiena, Guiana Francesa",CG,Caiena,Guiana Francesa,Américas,4.919,-52.33
+"Consulado em Saint Georges de l’Oyapock, Guiana Francesa",C,Saint-Georges de l’Oyapock,Guiana Francesa,,3.89,-51.801
+Delegação junto à UNESCO,M,Paris,França,Europa,48.865,2.356
+Delegação junto à OCDE e organizações econômicas,M,Paris,França,Europa,48.865,2.356
+Embaixada em Libreville,E,Libreville,Gabão,África,0.388,9.457
+Embaixada em Acra,E,Acra,Gana,África,5.6,-0.187
+Embaixada em Tbilisi,E,Tbilisi,Geórgia,Ásia e Oceania,41.723,44.811
+Embaixada em Atenas,E,Atenas,Grécia,Europa,37.984,23.736
+Embaixada em Guatemala,E,Guatemala,Guatemala,Américas,14.629,-90.514
+Embaixada em Georgetown,E,Georgetown,Guiana,Américas,6.799,-58.163
+Vice-Consulado em Lethem,VC,Lethem,Guiana,Américas,3.38,-59.801
+Embaixada em Conacri,E,Conacri,Guiné,África,9.641,-13.677
+Embaixada em Bissau,E,Bissau,Guiné-Bissau,África,11.861,-15.598
+Embaixada em Malabo,E,Malabo,Guiné Equatorial,África,3.751,8.784
+Embaixada em Porto Príncipe,E,Porto Príncipe,Haiti,Américas,18.542,-72.343
+Embaixada em Tegucigalpa,E,Tegucigalpa,Honduras,Américas,14.07,-87.207
+Embaixada em Budapeste,E,Budapeste,Hungria,Europa,47.506,19.047
+Embaixada em Nova Délhi,E,Nova Delhi,Índia,Ásia e Oceania,28.611,77.223
+Consulado-Geral em Mumbai,CG,Mumbai,Índia,Ásia e Oceania,19.082,72.893
+Embaixada em Jacarta,E,Jacarta,Indonésia,Ásia e Oceania,-6.202,106.866
+Delegação junto à ASEAN em Jacarta,M,Jacarta,Indonésia,,-6.202,106.866
+Embaixada em Teerã,E,Teerã,Irã,Oriente Médio,35.694,51.403
+Embaixada em Bagdá,E,Bagdá,Iraque,Oriente Médio,33.313,44.381
+Embaixada em Dublin,E,Dublin,Irlanda,Europa,53.355,-6.255
+Embaixada em Tel Aviv,E,Tel Aviv,Israel,Oriente Médio,32.081,34.789
+Embaixada em Roma,E,Roma,Itália,Europa,41.905,12.508
+Consulado-Geral em Milão,CG,Milão,Itália,Europa,45.466,9.198
+Consulado-Geral em Roma,CG,Roma,Itália,Europa,41.905,12.508
+Representação junto à FAO,M,Roma,Itália,Europa,41.905,12.508
+Embaixada em Kingston,E,Kingston,Jamaica,Américas,17.971,-76.793
+Embaixada em Tóquio,E,Tóquio,Japão,Ásia e Oceania,35.682,139.711
+Consulado-Geral em Hamamatsu,CG,Hamamatsu,Japão,Ásia e Oceania,34.714,137.751
+Consulado-Geral em Nagóia,CG,Nagoia,Japão,Ásia e Oceania,35.184,136.933
+Consulado-Geral em Tóquio,CG,Tóquio,Japão,Ásia e Oceania,35.682,139.711
+Embaixada em Amã,E,Amã,Jordânia,Oriente Médio,31.952,35.941
+Embaixada em Kuwait,E,Kuwait,Kuwait,Oriente Médio,29.383,47.99
+Embaixada em Beirute,E,Beirute,Líbano,Oriente Médio,33.894,35.508
+Embaixada em Kuala Lumpur,E,Kuala Lumpur,Malásia,Ásia e Oceania,3.139,101.705
+Embaixada em Bamako,E,Bamako,Mali,África,12.641,-7.997
+Embaixada em Rabat,E,Rabat,Marrocos,África,34.022,-6.835
+Embaixada em Nouakchott,E,Nouakchott,Mauritânia,África,18.081,-15.976
+Embaixada no México,E,México,México,Américas,19.43,-99.136
+Consulado-Geral no México,CG,México,México,,19.43,-99.136
+Embaixada em Maputo,E,Maputo,Moçambique,África,-25.975,32.581
+Embaixada em Yangon,E,Yangon,Mianmar,Ásia e Oceania,16.871,96.217
+Embaixada em Windhoek,E,Windhoek,Namíbia,África,-22.563,17.086
+Embaixada em Katmandu,E,Katmandu,Nepal,Ásia e Oceania,27.722,85.333
+Embaixada em Manágua,E,Manágua,Nicarágua,Américas,12.11,-86.254
+Embaixada em Abuja,E,Abuja,Nigéria,África,9.06,7.495
+Consulado-Geral em Lagos,CG,Lagos,Nigéria,,6.52,3.385
+Embaixada em Oslo,E,Oslo,Noruega,Europa,59.918,10.758
+Embaixada em Wellington,E,Wellington,Nova Zelândia,Ásia e Oceania,-41.297,174.813
+Embaixada em Mascate,E,Mascate,Omã,Oriente Médio,23.593,58.423
+Embaixada na Haia,E,Haia,Países Baixos,Europa,52.085,4.306
+Consulado-Geral em Amsterdã,CG,Amsterdã,Países Baixos,Europa,52.376,4.907
+Escritório de Representação em Ramala,ESC,Ramala,Palestina,Oriente Médio,31.904,35.208
+Embaixada no Panamá,E,Panamá,Panamá,Américas,8.981,-79.525
+Embaixada em Islamabad,E,Islamabade,Paquistão,Ásia e Oceania,33.683,73.064
+Embaixada em Assunção,E,Assunção,Paraguai,Américas,-25.263,-57.583
+Consulado-Geral em Assunção,CG,Assunção,Paraguai,Américas,-25.263,-57.583
+Consulado-Geral em Ciudad del Leste,CG,Ciudad del Este,Paraguai,Américas,-25.515,-54.614
+Consulado em Pedro Juan Caballero,C,Pedro Juan Caballero,Paraguai,Américas,-22.555,-55.731
+Consulado em Saltos del Guairá,C,Salto del Guairá,Paraguai,Américas,-24.063,-54.313
+Vice-Consulado em Concepción,VC,Concepción,Paraguai,,-23.415,-57.432
+Vice-Consulado em Encarnación,VC,Encarnación,Paraguai,,-27.334,-55.871
+Embaixada em Lima,E,Lima,Peru,Américas,-12.052,-77.046
+Consulado em Iquitos,C,Iquitos,Peru,Américas,-3.751,-73.253
+Embaixada em Varsóvia,E,Varsóvia,Polônia,Europa,52.234,21.017
+Embaixada em Lisboa,E,Lisboa,Portugal,Europa,38.723,-9.137
+Consulado-Geral em Faro,CG,Faro,Portugal,Europa,37.024,-7.927
+Consulado-Geral em Lisboa,CG,Lisboa,Portugal,Europa,38.723,-9.137
+Consulado-Geral no Porto,CG,Porto,Portugal,Europa,41.155,-8.607
+Missão junto à CPLP,M,Lisboa,Portugal,Europa,38.723,-9.137
+Embaixada em Nairobi,E,Nairóbi,Quênia,África,-1.29,36.83
+Embaixada em Londres,E,Londres,Reino Unido,Europa,51.517,-0.125
+Consulado-Geral em Londres,CG,Londres,Reino Unido,Europa,51.517,-0.125
+Representação junto aos Organismos Internacionais em Londres,M,Londres,Reino Unido,,51.517,-0.125
+Consulado-Geral em Edimburgo,CG,Edimburgo,Reino Unido,,55.957,-3.183
+Embaixada em São Domingos,E,São Domingos,República Dominicana,Américas,18.491,-69.932
+Embaixada em Praga,E,Praga,Tchéquia,Europa,50.085,14.429
+Embaixada em Bucareste,E,Bucareste,Romênia,Europa,44.433,26.108
+Embaixada em Kigali,E,Kigali,Ruanda,África,-1.951,30.069
+Embaixada em Moscou,E,Moscou,Rússia,Europa,55.755,37.63
+Embaixada em Castries,E,Castries,Santa Lúcia,Américas,14.011,-60.991
+Embaixada no Vaticano,E,Santa Sé,Santa Sé,Europa,41.905,12.456
+Embaixada em São Tomé,E,São Tomé,São Tomé e Príncipe,África,0.338,6.734
+Embaixada em Kingstown,E,Kingstown,São Vicente e Granadinas,Américas,13.159,-61.224
+Embaixada em Dacar,E,Dacar,Senegal,África,14.691,-17.439
+Embaixada em Belgrado,E,Belgrado,Sérvia,Europa,44.794,20.467
+Embaixada em Singapura,E,Singapura,Singapura,Ásia e Oceania,1.35,103.836
+Embaixada em Damasco,E,Damasco,Síria,Oriente Médio,33.512,36.299
+Embaixada em Colombo,E,Colombo,Sri Lanka,Ásia e Oceania,6.93,79.873
+Embaixada em Cartum,E,Cartum,Sudão,África,15.5,32.567
+Embaixada em Estocolmo,E,Estocolmo,Suécia,Europa,59.338,18.079
+Embaixada em Berna,E,Berna,Suíça,Europa,46.956,7.456
+Consulado-Geral em Genebra,CG,Genebra,Suíça,Europa,46.206,6.146
+Consulado-Geral em Zurique,CG,Zurique,Suíça,Europa,47.375,8.545
+Delegação junto à OMC,M,Genebra,Suíça,Europa,46.206,6.146
+Delegação em Genebra (ONU),M,Genebra,Suíça,Europa,46.206,6.146
+Delegação Permanente Junto à Conferência do Desarmamento,M,Genebra,Suíça,,46.206,6.146
+Embaixada em Paramaribo,E,Paramaribo,Suriname,Américas,5.849,-55.173
+Embaixada em Bangkok,E,Bangkok,Tailândia,Ásia e Oceania,13.761,100.516
+Embaixada em Dar es Salaam,E,Dar es Salaam,Tanzânia,África,-6.791,39.278
+Embaixada em Díli,E,Díli,Timor-Leste,Ásia e Oceania,-8.562,125.59
+Embaixada em Lomé,E,Lomé,Togo,África,6.131,1.223
+Embaixada em Port of Spain,E,Port of Spain,Trinidad e Tobago,Américas,10.651,-61.523
+Embaixada em Túnis,E,Túnis,Tunísia,África,36.804,10.175
+Embaixada em Ancara,E,Ancara,Turquia,Oriente Médio,39.933,32.859
+Consulado-Geral em Istambul,CG,Istambul,Turquia,,41.014,28.99
+Embaixada em Kiev,E,Kiev,Ucrânia,Europa,50.457,30.531
+Missão junto à União Europeia,M,Bruxelas,Bélgica,Europa,50.857,4.357
+Embaixada em Montevidéu,E,Montevidéu,Uruguai,Américas,-34.904,-56.164
+Consulado-Geral em Montevidéu,CG,Montevidéu,Uruguai,Américas,-34.904,-56.164
+Consulado-Geral em Rivera,CG,Rivera,Uruguai,Américas,-30.905,-55.554
+Consulado no Chuy,C,Chuy,Uruguai,Américas,-33.706,-53.462
+Vice-Consulado em Artigas,VC,Artigas,Uruguai,,-30.405,-56.473
+Vice-Consulado em Río Branco,VC,Río Branco,Uruguai,,-32.604,-53.394
+Delegação junto à ALADI e Mercosul,M,Montevidéu,Uruguai,Américas,-34.904,-56.164
+Embaixada em Caracas,E,Caracas,Venezuela,Américas,10.489,-66.902
+Vice-Consulado em Santa Elena do Uarén,VC,Santa Elena de Uairén,Venezuela,Américas,4.599,-61.114
+Embaixada em Hanói,E,Hanói,Vietnã,Ásia e Oceania,21.03,105.847
+Embaixada em Lusaca,E,Lusaca,Zâmbia,África,-15.423,28.288
+Embaixada em Harare,E,Harare,Zimbábue,África,-17.834,31.059
+Escritório Financeiro em Nova York,ESC,Nova York,Estados Unidos,Américas,40.755,-73.974
